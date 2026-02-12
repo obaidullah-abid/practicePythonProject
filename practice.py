@@ -1,1 +1,1 @@
-print("assalamu alaiku")
+print("hi")
